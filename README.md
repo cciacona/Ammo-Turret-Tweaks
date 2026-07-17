@@ -13,3 +13,9 @@ Does not modify artillery wagons and turrets. Use [Artillery Equality](https://m
 - **Ammo magazine-size multiplier:** `3` (a 10-round magazine becomes 30 rounds)
 - **Include single-shot ammo:** off
 - **Turret range multiplier:** `1.3` (the same maximum-range increase as an epic-quality turret)
+
+## Credits and license
+
+Distributed under the [MIT License](LICENSE), Copyright (c) 2026 cciacona.
+
+Thumbnail asset images sourced from Factorio.
