@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-07-16
+  Features:
+    - Added a startup setting for ammo magazine-size multiplier, defaulting to 3.
+    - Added an opt-in setting for applying the multiplier to single-shot ammo.
+    - Added a startup setting for turret range multiplier, defaulting to 1.3.

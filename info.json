@@ -1,0 +1,10 @@
+{
+  "name": "ammo-turret-tweaks",
+  "version": "1.0.0",
+  "factorio_version": "2.1",
+  "title": "Ammo & Turret Tweaks",
+  "author": "cciacona",
+  "homepage": "https://mods.factorio.com/mod/ammo-turret-tweaks",
+  "description": "Configure ammo magazine capacity and turret range with multipliers.",
+  "dependencies": ["base >= 2.1.0"]
+}
